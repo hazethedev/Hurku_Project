@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e346c7ddb815e4d9dc9ac7b731f675, type: 3}
+  m_Name: Kuyruk Settings
+  m_EditorClassIdentifier: 
+  Type: 2
+  <DivisionName>k__BackingField: Kuyruk
+  <CameraIndex>k__BackingField: 2
+  <AirDivisionParts>k__BackingField:
+  - Name: Kuyruk model 1
+    Level: 1
+    Tag: kuyruk_1
+    Speed:
+      ChangePolicy: 0
+      Value: 0
+    Range:
+      ChangePolicy: 0
+      Value: 0
+    Weight: 0
+  - Name: Kuyruk model 2
+    Level: 2
+    Tag: kuyruk_2
+    Speed:
+      ChangePolicy: 0
+      Value: 0
+    Range:
+      ChangePolicy: 0
+      Value: 0
+    Weight: 0
+  - Name: Kuyruk model 3
+    Level: 3
+    Tag: kuyruk_3
+    Speed:
+      ChangePolicy: 0
+      Value: 0
+    Range:
+      ChangePolicy: 0
+      Value: 0
+    Weight: 0
